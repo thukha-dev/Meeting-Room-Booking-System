@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 214 58% 97%;
+  --foreground: 222 38% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 38% 12%;
+  --border: 220 42% 85%;
+  --primary: 221 70% 47%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 217 42% 92%;
+  --secondary-foreground: 222 32% 18%;
+  --muted: 216 34% 93%;
+  --muted-foreground: 220 18% 36%;
+  --accent: 197 68% 88%;
+  --accent-foreground: 218 42% 16%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --ring: 0 0% 35%;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 223 43% 9%;
+  --foreground: 212 30% 94%;
+  --card: 223 40% 12%;
+  --card-foreground: 212 30% 94%;
+  --border: 224 22% 28%;
+  --primary: 209 95% 78%;
+  --primary-foreground: 222 44% 10%;
+  --secondary: 224 23% 18%;
+  --secondary-foreground: 214 25% 92%;
+  --muted: 223 22% 17%;
+  --muted-foreground: 218 15% 70%;
+  --accent: 207 52% 28%;
+  --accent-foreground: 210 38% 94%;
+  --destructive: 0 72% 52%;
+  --destructive-foreground: 0 0% 98%;
+  --ring: 0 0% 72%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply m-0 bg-background text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at 12% 15%, rgba(56, 189, 248, 0.36), transparent 38%),
+    radial-gradient(circle at 85% 20%, rgba(99, 102, 241, 0.3), transparent 36%),
+    radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.22), transparent 34%),
+    linear-gradient(120deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.12));
+  background-attachment: fixed;
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+#root {
+  @apply min-h-screen;
+}
